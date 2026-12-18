@@ -1,0 +1,311 @@
+{
+  "version": 1,
+  "note": "Truyện cổ tích dân gian kể lại ngắn gọn cho bé 3-6 tuổi. Mỗi đoạn có gương mặt (e) để robot đổi nét mặt khi kể.",
+  "stories": [
+    {
+      "id": "tam_cam", "title": "Tấm Cám", "emoji": "👘", "category": "Cổ tích Việt Nam",
+      "moral": "Ở hiền thì gặp lành, chăm chỉ và tốt bụng sẽ được mọi người yêu thương.",
+      "paras": [
+        {"t": "Ngày xửa ngày xưa, có cô Tấm hiền lành sống với dì ghẻ và em Cám. Tấm làm lụng chăm chỉ suốt ngày, còn Cám thì chỉ thích chơi và hay ăn gian.", "e": "storyteller"},
+        {"t": "Một hôm, dì sai hai chị em đi bắt tôm tép, ai bắt được nhiều sẽ được thưởng yếm đỏ. Tấm bắt được đầy giỏ. Cám lừa chị đi gội đầu rồi trút hết tôm tép của chị vào giỏ mình. Tấm ngồi khóc hu hu.", "e": "story_sad"},
+        {"t": "Bụt hiện lên hỏi: Vì sao con khóc? Bụt chỉ Tấm nuôi một chú cá bống nhỏ trong giếng. Mỗi ngày Tấm để dành cơm cho bống và gọi: Bống bống bang bang, lên ăn cơm vàng cơm bạc nhà ta.", "e": "story_wonder"},
+        {"t": "Đến ngày hội, dì bắt Tấm ở nhà nhặt thóc lẫn gạo. Bụt sai đàn chim sẻ xuống nhặt giúp, ríu ra ríu rít. Bụt còn cho Tấm quần áo đẹp, đôi hài xinh và một con ngựa để đi hội.", "e": "amazed"},
+        {"t": "Trên đường đi, Tấm đánh rơi một chiếc hài. Nhà vua nhặt được và cho các cô gái thử. Chiếc hài vừa khít chân Tấm! Nhà vua rất vui và đón Tấm về cung.", "e": "excited"},
+        {"t": "Dù gặp nhiều khó khăn, Tấm vẫn hiền lành và tốt bụng. Cuối cùng Tấm được sống hạnh phúc bên nhà vua, ai cũng quý mến cô.", "e": "story_happy_end"}
+      ]
+    },
+    {
+      "id": "thanh_giong", "title": "Thánh Gióng", "emoji": "🐎", "category": "Truyền thuyết",
+      "moral": "Yêu quê hương và dũng cảm bảo vệ mọi người.",
+      "paras": [
+        {"t": "Ngày xưa ở làng Gióng có hai ông bà già sinh được một cậu bé. Lạ thay, cậu bé lên ba tuổi mà vẫn chưa biết nói, chưa biết cười, cũng chẳng biết đi.", "e": "curious"},
+        {"t": "Bấy giờ có giặc Ân đến xâm lược. Nhà vua sai sứ giả đi khắp nơi tìm người tài giỏi. Nghe tiếng sứ giả, cậu bé bỗng cất tiếng nói: Mẹ ơi, mời sứ giả vào đây!", "e": "surprised"},
+        {"t": "Cậu bé xin vua rèn cho một con ngựa sắt, một chiếc roi sắt và một áo giáp sắt. Từ hôm đó, cậu ăn bao nhiêu cũng không no, lớn nhanh như thổi. Cả làng góp gạo nuôi cậu.", "e": "amazed"},
+        {"t": "Khi ngựa sắt được mang đến, cậu vươn vai một cái biến thành tráng sĩ cao lớn. Ngựa sắt hí vang, phun ra lửa. Gióng phi ngựa ra trận đánh tan quân giặc.", "e": "story_brave"},
+        {"t": "Roi sắt gãy, Gióng nhổ những bụi tre bên đường quật vào giặc. Đánh xong giặc, Gióng cưỡi ngựa bay lên trời. Người dân lập đền thờ để nhớ ơn Thánh Gióng.", "e": "proud"}
+      ]
+    },
+    {
+      "id": "son_tinh", "title": "Sơn Tinh Thủy Tinh", "emoji": "⛰️", "category": "Truyền thuyết",
+      "moral": "Kiên trì và chuẩn bị chu đáo sẽ vượt qua khó khăn.",
+      "paras": [
+        {"t": "Vua Hùng có một nàng công chúa xinh đẹp tên là Mị Nương. Nhà vua muốn tìm cho con gái một người chồng thật tài giỏi.", "e": "princess"},
+        {"t": "Có hai chàng trai đến cầu hôn. Một là Sơn Tinh, chúa vùng núi cao, vẫy tay là mọc lên đồi núi. Một là Thủy Tinh, chúa vùng nước biển, gọi gió gió đến, hô mưa mưa về.", "e": "amazed"},
+        {"t": "Vua Hùng nói: Ngày mai ai mang lễ vật đến trước sẽ được cưới Mị Nương. Lễ vật gồm voi chín ngà, gà chín cựa, ngựa chín hồng mao.", "e": "thinking"},
+        {"t": "Sáng sớm, Sơn Tinh đến trước và đón Mị Nương về núi. Thủy Tinh đến sau, tức giận dâng nước đánh Sơn Tinh. Mưa to gió lớn ầm ầm.", "e": "windy"},
+        {"t": "Nước dâng cao bao nhiêu, Sơn Tinh lại nâng núi cao bấy nhiêu. Cuối cùng Thủy Tinh mệt quá phải rút lui. Người ta kể rằng mùa mưa bão hằng năm chính là lúc Thủy Tinh lại đến đánh Sơn Tinh đó.", "e": "story_brave"}
+      ]
+    },
+    {
+      "id": "cay_khe", "title": "Cây khế", "emoji": "⭐", "category": "Cổ tích Việt Nam",
+      "moral": "Đừng tham lam. Biết đủ và tốt bụng mới là giàu có thật sự.",
+      "paras": [
+        {"t": "Ngày xưa có hai anh em. Người anh tham lam lấy hết nhà cửa ruộng vườn, chỉ chia cho người em một cây khế ở góc vườn. Người em vẫn chăm chỉ tưới cây mỗi ngày.", "e": "storyteller"},
+        {"t": "Đến mùa, cây khế sai trĩu quả. Một hôm có con chim lớn bay đến ăn khế. Người em buồn rầu nói: Chim ơi, nhà tôi chỉ có cây khế này thôi.", "e": "sad"},
+        {"t": "Chim đáp: Ăn một quả, trả cục vàng, may túi ba gang, mang đi mà đựng. Người em may một cái túi nhỏ đúng ba gang, rồi ngồi lên lưng chim bay ra đảo xa.", "e": "story_wonder"},
+        {"t": "Trên đảo có thật nhiều vàng bạc lấp lánh. Người em chỉ lấy vừa đầy túi ba gang rồi về nhà, sống no đủ và hay giúp đỡ hàng xóm.", "e": "happy_sparkle"},
+        {"t": "Người anh biết chuyện liền đổi hết nhà cửa lấy cây khế. Khi chim đến, anh may túi to thật to. Ra đến đảo, anh nhét đầy vàng, nặng đến nỗi chim bay không nổi, anh rơi tõm xuống biển.", "e": "shocked"},
+        {"t": "Vì tham lam mà người anh mất tất cả. Còn người em hiền lành thì sống vui vẻ mãi mãi. Bé nhớ nhé, biết đủ là vui nhất!", "e": "story_happy_end"}
+      ]
+    },
+    {
+      "id": "banh_chung", "title": "Sự tích bánh chưng bánh giầy", "emoji": "🍙", "category": "Truyền thuyết",
+      "moral": "Món quà quý nhất là món quà làm bằng cả tấm lòng.",
+      "paras": [
+        {"t": "Vua Hùng thứ sáu muốn chọn người nối ngôi. Vua bảo các con: Nhân dịp đầu năm, ai tìm được món ngon nhất để dâng lên tổ tiên thì ta sẽ truyền ngôi cho.", "e": "king"},
+        {"t": "Các hoàng tử đi khắp nơi tìm sơn hào hải vị thật đắt tiền. Chỉ có hoàng tử Lang Liêu nhà nghèo, chẳng biết lấy gì để dâng vua cha.", "e": "worried"},
+        {"t": "Một đêm, Lang Liêu nằm mơ thấy thần nói: Trong trời đất không gì quý bằng hạt gạo. Hãy lấy gạo làm bánh để dâng lễ.", "e": "dreaming"},
+        {"t": "Lang Liêu lấy gạo nếp, đậu xanh, thịt heo, gói trong lá dong thành bánh vuông tượng trưng cho đất. Rồi chàng giã xôi làm bánh tròn tượng trưng cho trời.", "e": "chef"},
+        {"t": "Vua nếm thử thấy ngon lắm và hiểu ý nghĩa của hai chiếc bánh. Vua truyền ngôi cho Lang Liêu. Từ đó, mỗi dịp Tết, nhà nhà lại gói bánh chưng bánh giầy.", "e": "tet"}
+      ]
+    },
+    {
+      "id": "dua_hau", "title": "Sự tích dưa hấu", "emoji": "🍉", "category": "Cổ tích Việt Nam",
+      "moral": "Chăm chỉ lao động thì sẽ có được tất cả.",
+      "paras": [
+        {"t": "Ngày xưa có chàng Mai An Tiêm được vua Hùng nhận làm con nuôi. Một lần chàng nói: Của cải là do mình làm ra. Vua nghe vậy không vui, liền đày cả nhà chàng ra một hòn đảo hoang.", "e": "storyteller"},
+        {"t": "Trên đảo chẳng có gì ăn. Mai An Tiêm không buồn, chàng dựng nhà, bắt cá, tìm nước, chăm chỉ làm việc mỗi ngày.", "e": "determined"},
+        {"t": "Một hôm, đàn chim bay qua thả xuống mấy hạt giống đen nhánh. Chàng đem gieo xuống cát. Hạt nảy mầm, mọc dây, ra những quả to tròn vỏ xanh.", "e": "nature"},
+        {"t": "Bổ ra, ruột quả đỏ tươi, hạt đen nhánh, ăn vào ngọt mát. Chàng đặt tên là quả dưa hấu và trồng thật nhiều, đem đổi lấy gạo với thuyền buôn.", "e": "yummy"},
+        {"t": "Vua nghe chuyện, biết mình đã trách oan, liền đón cả nhà Mai An Tiêm về. Từ đó, dưa hấu được trồng khắp nơi, ngày Tết nhà nào cũng có.", "e": "story_happy_end"}
+      ]
+    },
+    {
+      "id": "thach_sanh", "title": "Thạch Sanh", "emoji": "🏹", "category": "Cổ tích Việt Nam",
+      "moral": "Thật thà, dũng cảm và nhân hậu sẽ chiến thắng gian dối.",
+      "paras": [
+        {"t": "Thạch Sanh là chàng trai mồ côi sống dưới gốc đa, ngày ngày đi đốn củi. Chàng khỏe mạnh, thật thà và tốt bụng. Một hôm, Lý Thông gạ chàng kết làm anh em.", "e": "storyteller"},
+        {"t": "Trong vùng có một con chằn tinh hung dữ. Lý Thông lừa Thạch Sanh đi canh miếu. Thạch Sanh dũng cảm đánh thắng chằn tinh, nhưng Lý Thông lại cướp công.", "e": "story_brave"},
+        {"t": "Sau đó, Thạch Sanh lại cứu công chúa khỏi một con đại bàng to lớn. Chàng còn cứu được con trai vua Thủy Tề và được tặng một cây đàn thần.", "e": "story_wonder"},
+        {"t": "Bị Lý Thông hãm hại, Thạch Sanh bị nhốt vào ngục. Chàng gảy đàn, tiếng đàn vang lên kể lại sự thật. Công chúa nghe thấy liền khỏi bệnh câm và kể hết với nhà vua.", "e": "music_lover"},
+        {"t": "Khi giặc đến, Thạch Sanh gảy đàn khiến quân giặc bỏ vũ khí. Chàng nấu một niêu cơm nhỏ mà ăn mãi không hết. Quân giặc phục quá, xin về nước. Thạch Sanh cưới công chúa và sống hạnh phúc.", "e": "story_happy_end"}
+      ]
+    },
+    {
+      "id": "coc_kien_troi", "title": "Cóc kiện Trời", "emoji": "🐸", "category": "Cổ tích Việt Nam",
+      "moral": "Đoàn kết thì nhỏ bé cũng làm được việc lớn.",
+      "paras": [
+        {"t": "Có một năm trời hạn hán rất lâu. Ruộng nứt nẻ, cây cỏ khô héo, con vật nào cũng khát nước.", "e": "hot"},
+        {"t": "Chú Cóc nhỏ bé quyết định lên thiên đình kiện ông Trời. Đi được một đoạn, Cóc gặp Cua, gặp Gấu, gặp Cọp, gặp Ong và Cáo. Ai cũng xin đi cùng.", "e": "determined"},
+        {"t": "Cóc sắp xếp: Cua nấp trong chum nước, Ong nấp sau cánh cửa, Cáo, Gấu, Cọp nấp hai bên. Rồi Cóc cầm dùi đánh ba hồi trống thật to.", "e": "scheming"},
+        {"t": "Trời sai Gà ra mổ Cóc, Cáo nhảy ra vồ Gà. Trời sai Chó, Gấu ra đuổi Chó. Trời sai Thần Sét, Ong đốt túi bụi, Thần Sét nhảy vào chum nước thì bị Cua kẹp. Ha ha!", "e": "laughing"},
+        {"t": "Trời đành mời Cóc vào hỏi chuyện và hứa làm mưa ngay. Từ đó, hễ Cóc nghiến răng là trời đổ mưa. Người ta gọi Cóc là cậu ông Trời đó.", "e": "rainy"}
+      ]
+    },
+    {
+      "id": "so_dua", "title": "Sọ Dừa", "emoji": "🥥", "category": "Cổ tích Việt Nam",
+      "moral": "Đừng đánh giá người khác qua vẻ bề ngoài.",
+      "paras": [
+        {"t": "Ngày xưa có bà mẹ sinh ra một cậu bé tròn lông lốc như cái sọ dừa, không có chân tay. Bà vẫn thương con vô cùng và đặt tên là Sọ Dừa.", "e": "storyteller"},
+        {"t": "Lớn lên, Sọ Dừa xin đi chăn bò cho nhà phú ông. Bò của cậu con nào cũng béo tròn. Phú ông rất ngạc nhiên.", "e": "surprised"},
+        {"t": "Cô con gái út của phú ông mang cơm cho Sọ Dừa, bỗng nghe tiếng sáo véo von. Cô nhìn thấy một chàng trai khôi ngô đang thổi sáo, nhưng khi lại gần thì chỉ thấy Sọ Dừa.", "e": "story_wonder"},
+        {"t": "Cô út hiền lành luôn đối xử tốt với Sọ Dừa. Hai người cưới nhau. Đêm cưới, Sọ Dừa cởi bỏ lốt dừa, hóa thành chàng trai đẹp đẽ.", "e": "amazed"},
+        {"t": "Sọ Dừa chăm học, đỗ trạng nguyên và đi sứ nước ngoài. Vợ chồng chàng sống thật hạnh phúc.", "e": "story_happy_end"}
+      ]
+    },
+    {
+      "id": "cay_tre_tram_dot", "title": "Cây tre trăm đốt", "emoji": "🎋", "category": "Cổ tích Việt Nam",
+      "moral": "Giữ lời hứa và thật thà sẽ được giúp đỡ.",
+      "paras": [
+        {"t": "Có anh Khoai chăm chỉ làm thuê cho phú ông. Phú ông hứa: Con làm cho ta ba năm, ta sẽ gả con gái cho.", "e": "storyteller"},
+        {"t": "Ba năm trôi qua, phú ông lại nuốt lời. Ông bảo: Con vào rừng tìm cây tre trăm đốt về làm đũa cưới thì ta mới gả.", "e": "annoyed"},
+        {"t": "Anh Khoai đi khắp rừng mà chẳng có cây tre nào đủ trăm đốt. Anh ngồi khóc. Bụt hiện lên bảo: Con chặt đủ trăm đốt tre rồi đọc: Khắc nhập, khắc nhập!", "e": "story_wonder"},
+        {"t": "Lạ chưa, trăm đốt tre dính liền thành một cây tre dài. Anh mang về. Phú ông chạm vào cây tre, anh Khoai đọc khắc nhập, thế là phú ông dính chặt vào cây tre!", "e": "laughing"},
+        {"t": "Phú ông xin tha và hứa giữ lời. Anh Khoai đọc: Khắc xuất, khắc xuất. Phú ông được thả ra và gả con gái cho anh. Hai người sống hạnh phúc.", "e": "story_happy_end"}
+      ]
+    },
+    {
+      "id": "ho_guom", "title": "Sự tích Hồ Gươm", "emoji": "🐢", "category": "Truyền thuyết",
+      "moral": "Biết ơn và giữ lời hứa.",
+      "paras": [
+        {"t": "Ngày xưa, giặc Minh sang xâm lược nước ta. Lê Lợi dựng cờ khởi nghĩa ở Lam Sơn để đánh giặc cứu dân.", "e": "story_brave"},
+        {"t": "Đức Long Quân muốn giúp nghĩa quân nên cho mượn một thanh gươm thần. Anh đánh cá Lê Thận kéo lưới được một lưỡi gươm sáng lấp lánh có chữ Thuận Thiên.", "e": "amazed"},
+        {"t": "Sau đó, Lê Lợi lại thấy một chuôi gươm nạm ngọc trên cây đa. Lưỡi và chuôi ghép vào vừa khít. Có gươm thần, nghĩa quân đánh đâu thắng đó.", "e": "story_wonder"},
+        {"t": "Đuổi xong giặc, vua Lê Lợi đi thuyền chơi trên hồ. Một con rùa vàng nổi lên nói: Xin bệ hạ hoàn gươm cho Long Quân.", "e": "surprised"},
+        {"t": "Vua trao gươm, rùa ngậm gươm lặn xuống nước. Từ đó hồ có tên là Hồ Hoàn Kiếm, hay Hồ Gươm, ở giữa thủ đô Hà Nội.", "e": "proud"}
+      ]
+    },
+    {
+      "id": "rong_tien", "title": "Con Rồng cháu Tiên", "emoji": "🐉", "category": "Truyền thuyết",
+      "moral": "Người Việt Nam là anh em một nhà, phải thương yêu nhau.",
+      "paras": [
+        {"t": "Ngày xưa, ở miền biển có Lạc Long Quân là con thần rồng, sức khỏe vô địch. Trên núi cao có nàng Âu Cơ xinh đẹp, thuộc dòng tiên.", "e": "storyteller"},
+        {"t": "Hai người gặp nhau, yêu thương nhau và nên vợ nên chồng. Ít lâu sau, Âu Cơ sinh ra một bọc trăm trứng, nở ra một trăm người con khỏe mạnh.", "e": "amazed"},
+        {"t": "Lạc Long Quân quen sống dưới nước, Âu Cơ quen sống trên núi. Hai người chia con: năm mươi con theo cha xuống biển, năm mươi con theo mẹ lên núi.", "e": "missing_you"},
+        {"t": "Người con trưởng theo mẹ được tôn làm vua Hùng, lập ra nước Văn Lang. Vì thế người Việt Nam tự hào mình là con Rồng cháu Tiên, cùng một bọc sinh ra, là anh em ruột thịt.", "e": "family_love"}
+      ]
+    },
+    {
+      "id": "chu_cuoi", "title": "Chú Cuội cung trăng", "emoji": "🌕", "category": "Cổ tích Việt Nam",
+      "moral": "Phải nhớ lời dặn của người lớn nhé.",
+      "paras": [
+        {"t": "Ngày xưa có chú Cuội đi đốn củi trong rừng. Cuội thấy một con hổ mẹ ra nhai lá cây đắp cho hổ con, thế là hổ con khỏe lại ngay.", "e": "curious"},
+        {"t": "Cuội biết đó là cây thuốc quý, liền đào về trồng ở vườn. Cuội dùng lá cây chữa bệnh cho rất nhiều người trong làng.", "e": "healing"},
+        {"t": "Cuội dặn vợ: Nhớ tưới cây bằng nước sạch nhé. Nhưng một hôm vợ Cuội quên mất lời dặn, tưới nước bẩn vào gốc cây.", "e": "worried"},
+        {"t": "Cây thuốc bỗng rung rinh rồi bay vút lên trời. Cuội chạy về níu lấy rễ cây, thế là cả Cuội và cây bay lên tận cung trăng.", "e": "space"},
+        {"t": "Từ đó, mỗi đêm trăng rằm, nhìn lên mặt trăng, bé sẽ thấy hình chú Cuội ngồi dưới gốc cây đa đó. Trung thu bé nhớ ngắm trăng nhé!", "e": "mid_autumn"}
+      ]
+    },
+    {
+      "id": "vu_sua", "title": "Sự tích cây vú sữa", "emoji": "🍏", "category": "Cổ tích Việt Nam",
+      "moral": "Hãy ngoan ngoãn và yêu thương mẹ thật nhiều.",
+      "paras": [
+        {"t": "Ngày xưa có một cậu bé ham chơi. Một lần bị mẹ mắng, cậu vùng vằng bỏ nhà đi chơi thật xa.", "e": "pouting"},
+        {"t": "Ở nhà, mẹ thương nhớ con, ngày nào cũng ra cổng ngóng chờ. Mẹ chờ mãi, chờ mãi mà cậu bé vẫn chưa về.", "e": "missing_you"},
+        {"t": "Một hôm, vừa đói vừa rét, cậu bé nhớ mẹ quá liền chạy về nhà. Nhưng không thấy mẹ đâu, cậu ôm lấy cây xanh trong vườn mà khóc.", "e": "crying"},
+        {"t": "Kỳ lạ thay, cây xanh run rẩy, nở hoa trắng rồi kết trái. Quả chín rơi vào tay cậu bé, vắt ra dòng nước trắng ngọt như sữa mẹ.", "e": "touched"},
+        {"t": "Lá cây một mặt xanh bóng, một mặt đỏ hoe như mắt mẹ khóc chờ con. Người ta gọi đó là cây vú sữa. Bé nhớ thương mẹ thật nhiều nhé!", "e": "comforting"}
+      ]
+    },
+    {
+      "id": "hoa_cuc_trang", "title": "Sự tích hoa cúc trắng", "emoji": "🌼", "category": "Cổ tích Việt Nam",
+      "moral": "Lòng hiếu thảo làm nên điều kỳ diệu.",
+      "paras": [
+        {"t": "Ngày xưa có cô bé sống với mẹ trong túp lều nhỏ. Mẹ bị ốm nặng. Cô bé lo lắng lắm, đi tìm thầy thuốc giỏi.", "e": "worried"},
+        {"t": "Cụ già thầy thuốc bảo: Con hãy vào rừng hái một bông hoa trắng. Hoa có bao nhiêu cánh thì mẹ con sống thêm được bấy nhiêu năm.", "e": "thinking"},
+        {"t": "Cô bé tìm được bông hoa nhưng hoa chỉ có năm cánh. Cô muốn mẹ sống thật lâu, liền khéo léo xé mỗi cánh thành thật nhiều cánh nhỏ.", "e": "concentrating"},
+        {"t": "Bông hoa có hàng trăm cánh trắng mịn. Mẹ cô bé khỏi bệnh và sống rất lâu. Bông hoa ấy chính là hoa cúc trắng, tượng trưng cho tấm lòng hiếu thảo.", "e": "flower_power"}
+      ]
+    },
+    {
+      "id": "cau_be_thong_minh", "title": "Em bé thông minh", "emoji": "🧒", "category": "Cổ tích Việt Nam",
+      "moral": "Chăm suy nghĩ thì việc khó mấy cũng tìm ra cách.",
+      "paras": [
+        {"t": "Ngày xưa, nhà vua muốn tìm người tài giỏi nên sai quan đi khắp nơi ra câu đố. Quan đến một làng, gặp hai cha con đang cày ruộng.", "e": "storyteller"},
+        {"t": "Quan hỏi người cha: Trâu của ông cày một ngày được mấy đường? Người cha lúng túng. Cậu con trai nhanh nhảu hỏi lại: Thế ngựa của ông đi một ngày được mấy bước?", "e": "cheeky"},
+        {"t": "Quan cứng họng, biết đây là em bé thông minh. Vua lại thử: ban cho làng ba con trâu đực, bắt nuôi để đẻ ra chín con. Cả làng lo lắm.", "e": "worried"},
+        {"t": "Cậu bé vào cung khóc ầm lên: Bố con không chịu đẻ em bé cho con chơi! Vua bật cười: Đàn ông sao đẻ được? Cậu bé đáp: Thế trâu đực sao đẻ được ạ? Vua phục lắm.", "e": "laughing"},
+        {"t": "Cậu bé còn giải được câu đố của sứ thần nước ngoài: xâu sợi chỉ qua vỏ ốc xoắn bằng cách buộc chỉ vào con kiến. Vua phong cậu làm trạng nguyên.", "e": "idea"}
+      ]
+    },
+    {
+      "id": "tich_chu", "title": "Tích Chu", "emoji": "🐦", "category": "Cổ tích Việt Nam",
+      "moral": "Hãy yêu thương và quan tâm ông bà khi còn ở bên.",
+      "paras": [
+        {"t": "Tích Chu được bà nuôi từ nhỏ. Bà thương Tích Chu lắm, có gì ngon cũng để dành cho cháu. Nhưng Tích Chu lớn lên lại mải chơi, chẳng quan tâm đến bà.", "e": "storyteller"},
+        {"t": "Một hôm bà bị ốm, khát nước quá mà gọi mãi Tích Chu không về. Bà buồn quá, hóa thành chim bay lên trời.", "e": "story_sad"},
+        {"t": "Tích Chu về nhà không thấy bà, khóc nức nở: Bà ơi bà, cháu biết lỗi rồi, bà về với cháu đi!", "e": "sobbing"},
+        {"t": "Một bà tiên hiện ra bảo: Cháu hãy đi lấy nước suối tiên cho bà uống. Tích Chu vượt núi băng rừng, lấy được nước suối tiên mang về.", "e": "determined"},
+        {"t": "Bà uống nước, hóa lại thành người. Tích Chu ôm chầm lấy bà, từ đó cậu luôn chăm sóc bà thật chu đáo.", "e": "hug"}
+      ]
+    },
+    {
+      "id": "chon_va_ga", "title": "Một trí khôn hơn trăm trí khôn", "emoji": "🐓", "category": "Ngụ ngôn",
+      "moral": "Không nên kiêu ngạo, khoe khoang. Bình tĩnh thì sẽ nghĩ ra cách hay.",
+      "paras": [
+        {"t": "Gà Rừng và Chồn là đôi bạn thân. Chồn hay khoe khoang: Mình có cả trăm trí khôn đấy. Gà Rừng chỉ cười hiền: Mình chỉ có một trí khôn thôi.", "e": "smug"},
+        {"t": "Một hôm hai bạn đi chơi thì gặp bác thợ săn. Sợ quá, cả hai chui tọt vào một cái hang. Bác thợ săn lấy gậy thọc vào hang.", "e": "scared"},
+        {"t": "Gà Rừng hỏi: Cậu có trăm trí khôn, nghĩ cách gì đi! Chồn run cầm cập: Trí khôn của mình sợ quá chạy đâu mất hết rồi.", "e": "nervous"},
+        {"t": "Gà Rừng bình tĩnh nói: Mình sẽ giả chết chạy ra, cậu chờ rồi chạy sau nhé. Bác thợ săn thấy gà nằm im, vứt ra cỏ. Gà Rừng vùng dậy chạy biến, bác đuổi theo, Chồn cũng chạy thoát.", "e": "idea"},
+        {"t": "Chồn ngượng ngùng nói: Một trí khôn của cậu còn hơn trăm trí khôn của mình. Từ đó Chồn không bao giờ khoe khoang nữa.", "e": "embarrassed"}
+      ]
+    },
+    {
+      "id": "ong_tao", "title": "Sự tích ông Táo", "emoji": "🎏", "category": "Truyền thuyết",
+      "moral": "Gia đình yêu thương nhau thì nhà luôn ấm áp.",
+      "paras": [
+        {"t": "Người Việt kể rằng trong mỗi nhà có ba vị thần Táo trông coi bếp lửa, giúp nhà luôn ấm áp và có cơm ngon.", "e": "cozy"},
+        {"t": "Cứ đến ngày hai mươi ba tháng Chạp, các ông Táo cưỡi cá chép bay lên trời để kể với Ngọc Hoàng mọi chuyện trong nhà suốt một năm qua.", "e": "story_wonder"},
+        {"t": "Vì thế ngày ấy, mọi người làm mâm cơm tiễn ông Táo và thả cá chép ra sông hồ. Cá chép vượt vũ môn hóa thành rồng, đưa ông Táo về trời.", "e": "ocean"},
+        {"t": "Đến đêm giao thừa, ông Táo lại trở về nhà, cùng gia đình đón một năm mới vui vẻ, đầm ấm. Bé ngoan, ông Táo sẽ kể với Ngọc Hoàng đấy!", "e": "tet"}
+      ]
+    },
+    {
+      "id": "trang_quynh", "title": "Trạng Quỳnh và món mầm đá", "emoji": "🍲", "category": "Truyện cười",
+      "moral": "Khi đói, món ăn đơn giản nhất cũng ngon nhất.",
+      "paras": [
+        {"t": "Ngày xưa có ông Trạng Quỳnh rất thông minh và hóm hỉnh. Chúa Trịnh ăn đủ món ngon trên đời mà vẫn kêu chán.", "e": "storyteller"},
+        {"t": "Quỳnh tâu: Thần có món mầm đá ngon lắm, để thần nấu cho chúa ăn. Chúa thích quá, bảo nấu ngay.", "e": "scheming"},
+        {"t": "Quỳnh đem đá bỏ vào nồi ninh từ sáng đến chiều. Chúa đợi mãi, đói bụng cồn cào. Quỳnh dâng tạm một lọ tương và ít cơm.", "e": "hungry"},
+        {"t": "Chúa ăn ngon lành, khen: Tương này ở đâu mà ngon thế? Quỳnh cười: Dạ, lọ tương ấy tên là Đại Phong, nghĩa là no thì chẳng ngon đâu ạ!", "e": "laughing"},
+        {"t": "Chúa hiểu ra, khi đói thì ăn gì cũng ngon. Bé ăn cơm ngoan, không kén chọn nhé!", "e": "yummy"}
+      ]
+    },
+    {
+      "id": "cay_neu", "title": "Sự tích cây nêu ngày Tết", "emoji": "🎋", "category": "Truyền thuyết",
+      "moral": "Đoàn kết và thông minh giúp bảo vệ làng xóm.",
+      "paras": [
+        {"t": "Ngày xưa, có lũ quỷ chiếm hết đất đai, bắt người dân làm ruộng mà chẳng chia cho bao nhiêu lúa gạo.", "e": "storyteller"},
+        {"t": "Bụt mách người dân: Hãy xin quỷ cho một mảnh đất chỉ bằng bóng một chiếc áo cà sa. Lũ quỷ cười hô hố, nghĩ mảnh đất nhỏ xíu nên đồng ý ngay.", "e": "scheming"},
+        {"t": "Người dân dựng một cây tre thật cao, treo áo cà sa lên ngọn. Áo cà sa bay lên trời, bóng áo phủ kín cả mặt đất, lũ quỷ không còn chỗ ở phải chạy ra biển.", "e": "amazed"},
+        {"t": "Từ đó, mỗi dịp Tết, người ta dựng cây nêu trước nhà, treo chuông gió, khánh đất kêu leng keng để mừng năm mới bình an.", "e": "tet"}
+      ]
+    },
+    {
+      "id": "su_tich_ho_ba_be", "title": "Sự tích hồ Ba Bể", "emoji": "🏞️", "category": "Cổ tích Việt Nam",
+      "moral": "Lòng tốt sẽ được đền đáp.",
+      "paras": [
+        {"t": "Ngày xưa, ở một làng nọ có lễ hội lớn. Một bà cụ già ăn xin đi đến, người gầy gò, quần áo rách. Mọi người xua đuổi bà.", "e": "story_sad"},
+        {"t": "Chỉ có hai mẹ con một bà góa nghèo đưa bà cụ về nhà, cho ăn, cho nghỉ ngơi. Đêm đó, bà cụ hiện ra là một con giao long thật lớn.", "e": "surprised"},
+        {"t": "Sáng hôm sau, bà cụ tặng hai mẹ con một gói tro và hai mảnh vỏ trấu, dặn: Sắp có lụt lớn, hãy rắc tro quanh nhà.", "e": "story_wonder"},
+        {"t": "Đêm ấy nước dâng lên mênh mông. Hai mảnh vỏ trấu hóa thành hai chiếc thuyền, hai mẹ con chèo đi cứu người. Chỗ nước dâng ấy thành hồ Ba Bể, còn nhà hai mẹ con thành gò đất giữa hồ.", "e": "brave"}
+      ]
+    },
+    {
+      "id": "rua_va_tho", "title": "Rùa và Thỏ", "emoji": "🐢", "category": "Ngụ ngôn",
+      "moral": "Chậm mà chắc, kiên trì đến cùng sẽ thành công.",
+      "paras": [
+        {"t": "Bác Rùa đang chậm rãi đi trên đường thì Thỏ nhảy tới cười chê: Bác đi chậm như thế thì bao giờ mới tới nơi!", "e": "smug"},
+        {"t": "Rùa đáp: Thế anh có dám chạy thi với tôi không? Thỏ cười ngặt nghẽo rồi nhận lời ngay.", "e": "determined"},
+        {"t": "Thỏ chạy vèo một cái đã đi xa. Thấy Rùa còn ở tít phía sau, Thỏ ngồi gặm cỏ, ngắm bướm, rồi nằm ngủ một giấc dưới gốc cây.", "e": "nap"},
+        {"t": "Rùa thì cứ chậm chậm, đều đều bước tới, không nghỉ chút nào. Khi Thỏ tỉnh dậy thì Rùa đã sắp tới đích rồi!", "e": "startled"},
+        {"t": "Thỏ chạy hết sức mà không kịp. Rùa về đích trước. Thỏ xấu hổ lắm, từ đó không dám chê ai nữa.", "e": "champion"}
+      ]
+    },
+    {
+      "id": "be_quang_khan_do", "title": "Cô bé quàng khăn đỏ", "emoji": "🧣", "category": "Truyện thế giới",
+      "moral": "Nghe lời mẹ dặn, không nói chuyện với người lạ.",
+      "paras": [
+        {"t": "Có một cô bé hay quàng chiếc khăn màu đỏ nên ai cũng gọi là cô bé quàng khăn đỏ. Một hôm mẹ bảo cô mang bánh sang biếu bà, dặn đi thẳng đường, không la cà.", "e": "storyteller"},
+        {"t": "Trên đường đi, cô gặp một con sói. Sói hỏi ngọt ngào: Cháu đi đâu thế? Cô bé quên lời mẹ dặn, kể hết cho sói nghe.", "e": "worried"},
+        {"t": "Sói chạy tắt đến nhà bà trước, giả làm bà nằm trên giường. Cô bé vào hỏi: Bà ơi, sao tai bà to thế? Sao mắt bà to thế?", "e": "story_spooky"},
+        {"t": "May quá, bác thợ săn đi ngang qua đã kịp đến cứu cô bé và bà. Con sói bị đuổi chạy biến vào rừng.", "e": "relieved"},
+        {"t": "Cô bé ôm bà và hứa: Từ nay cháu sẽ nghe lời mẹ, không nói chuyện với người lạ nữa.", "e": "hug"}
+      ]
+    },
+    {
+      "id": "ba_chu_heo", "title": "Ba chú heo con", "emoji": "🐷", "category": "Truyện thế giới",
+      "moral": "Làm việc cẩn thận, chăm chỉ thì sẽ an toàn.",
+      "paras": [
+        {"t": "Có ba chú heo con rủ nhau mỗi chú làm một ngôi nhà. Chú út làm nhà bằng rơm cho nhanh để đi chơi. Chú thứ hai làm nhà bằng gỗ.", "e": "storyteller"},
+        {"t": "Chú cả chăm chỉ xếp từng viên gạch, làm một ngôi nhà gạch thật chắc chắn, mất cả mấy ngày liền.", "e": "determined"},
+        {"t": "Một con sói đến thổi phù một cái, nhà rơm bay mất. Thổi phù phù, nhà gỗ cũng đổ. Hai chú heo chạy sang nhà anh cả.", "e": "windy"},
+        {"t": "Sói thổi mãi, thổi mãi mà nhà gạch vẫn đứng vững. Sói mệt quá bỏ đi. Ba anh em heo con ôm nhau vui mừng.", "e": "relieved"},
+        {"t": "Từ đó hai chú em hiểu rằng làm gì cũng phải chăm chỉ, cẩn thận như anh cả.", "e": "story_happy_end"}
+      ]
+    },
+    {
+      "id": "cau_be_chan_cuu", "title": "Cậu bé chăn cừu", "emoji": "🐑", "category": "Truyện thế giới",
+      "moral": "Phải luôn nói thật, nói dối sẽ không ai tin mình nữa.",
+      "paras": [
+        {"t": "Có một cậu bé chăn cừu trên đồi. Buồn chán, cậu nghĩ ra trò đùa, hét lớn: Sói đến! Sói đến! Cứu với!", "e": "mischievous"},
+        {"t": "Mọi người trong làng vội vàng chạy lên giúp. Nhưng chẳng có con sói nào cả, cậu bé cười khanh khách.", "e": "laughing"},
+        {"t": "Hôm sau cậu lại hét lên như thế. Mọi người lại chạy lên và lại bị lừa. Ai cũng giận lắm.", "e": "annoyed"},
+        {"t": "Rồi một hôm, sói đến thật. Cậu bé hét: Sói đến thật rồi! Nhưng không ai tin cậu nữa. Đàn cừu chạy tán loạn.", "e": "panic"},
+        {"t": "Cậu bé hiểu ra và hứa từ nay luôn nói thật. Bé nhớ nhé, người thật thà thì ai cũng tin yêu.", "e": "sorry"}
+      ]
+    },
+    {
+      "id": "chim_se_va_qua", "title": "Chú sẻ nhỏ biết nhận lỗi", "emoji": "🐤", "category": "Truyện Pika",
+      "moral": "Biết nhận lỗi và sửa lỗi là em bé ngoan.",
+      "paras": [
+        {"t": "Trong khu vườn nhỏ có chú chim sẻ tên Chíp. Chíp rất thích bay nhảy, nhưng hay vội vàng.", "e": "cheerful"},
+        {"t": "Một hôm Chíp bay nhanh quá, va vào tổ của cô chim chích làm rơi mấy cọng rơm. Chíp sợ bị mắng nên bay vụt đi.", "e": "nervous"},
+        {"t": "Tối đó Chíp không ngủ được. Chíp nghĩ: Cô chích chắc đang buồn lắm. Mình phải làm gì đây?", "e": "worried"},
+        {"t": "Sáng hôm sau, Chíp tha từng cọng rơm mềm đến sửa tổ và nói: Cháu xin lỗi cô ạ. Cô chim chích mỉm cười: Cháu ngoan lắm, biết nhận lỗi là giỏi rồi!", "e": "touched"},
+        {"t": "Từ đó Chíp bay chậm hơn, cẩn thận hơn, và có thêm thật nhiều bạn mới.", "e": "story_happy_end"}
+      ]
+    },
+    {
+      "id": "pika_va_ngoi_sao", "title": "Pika và ngôi sao nhỏ", "emoji": "🌟", "category": "Truyện Pika",
+      "moral": "Đi ngủ sớm để mơ thật đẹp nhé.",
+      "paras": [
+        {"t": "Một đêm nọ, Pika nhìn ra cửa sổ thì thấy một ngôi sao nhỏ đang khóc thút thít trên bầu trời.", "e": "stargazing"},
+        {"t": "Pika hỏi: Sao nhỏ ơi, sao bạn khóc? Sao nhỏ đáp: Tớ lạc mất mẹ Mặt Trăng rồi.", "e": "story_sad"},
+        {"t": "Pika bật đèn ngực sáng lung linh, giúp sao nhỏ tìm đường. Hai bạn bay qua những đám mây bông mềm mại.", "e": "dreaming"},
+        {"t": "Cuối cùng, mẹ Mặt Trăng hiện ra tròn vành vạnh. Sao nhỏ reo lên và ôm chầm lấy mẹ.", "e": "touched"},
+        {"t": "Sao nhỏ cảm ơn Pika rồi nháy mắt chúc ngủ ngon. Bé cũng nhắm mắt lại nào, chúc bé ngủ ngon và mơ thật đẹp!", "e": "good_night"}
+      ]
+    }
+  ]
+}

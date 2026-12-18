@@ -1,0 +1,571 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover,maximum-scale=1,user-scalable=no">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-title" content="PikaBot Cloud">
+  <meta name="theme-color" content="#0f172a">
+  <title>PikaBot Cloud • Đi đâu cũng nói</title>
+  <style>
+    :root{--bg:#0b1120;--card:#131c31;--card2:#1a2642;--line:rgba(148,163,184,.16);--txt:#f8fafc;--mut:#94a3b8;--pri:#38bdf8;--acc:#818cf8;--ok:#34d399;--warn:#fbbf24;--bad:#fb7185}
+    *{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+    body{margin:0;background:var(--bg);color:var(--txt);font-family:-apple-system,BlinkMacSystemFont,"SF Pro Display",Segoe UI,sans-serif;padding-bottom:88px}
+    header{position:sticky;top:0;z-index:20;display:flex;align-items:center;justify-content:space-between;padding:14px 16px;background:rgba(11,17,32,.9);backdrop-filter:blur(16px);border-bottom:1px solid var(--line)}
+    .brand{display:flex;align-items:center;gap:10px;font-weight:800;font-size:18px}
+    .chip{display:inline-flex;align-items:center;gap:7px;padding:6px 12px;border-radius:999px;font-size:12px;font-weight:700;background:var(--card2);border:1px solid var(--line)}
+    .dot{width:9px;height:9px;border-radius:50%;background:var(--warn)}
+    .chip.ok .dot{background:var(--ok);box-shadow:0 0 10px var(--ok)}
+    .chip.bad .dot{background:var(--bad)}
+    main{max-width:520px;margin:0 auto;padding:14px}
+    .tab-view{display:none}.tab-view.active{display:block}
+    .card{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:16px;margin-bottom:14px}
+    h2{margin:0 0 6px;font-size:17px}h3{margin:0 0 10px;font-size:15px;color:#cbd5e1}
+    .mut{color:var(--mut);font-size:13px;line-height:1.45}
+    .mic-hero{text-align:center;padding:22px 16px;background:radial-gradient(circle at top,rgba(56,189,248,.16),transparent 70%),var(--card)}
+    .mic-btn{width:132px;height:132px;border-radius:50%;border:none;cursor:pointer;font-size:48px;color:#0f172a;background:linear-gradient(135deg,#38bdf8,#818cf8);box-shadow:0 10px 35px rgba(56,189,248,.35);transition:transform .15s,box-shadow .2s;display:inline-flex;align-items:center;justify-content:center;position:relative}
+    .mic-btn:active{transform:scale(.94)}
+    .mic-btn.rec{background:linear-gradient(135deg,#fb7185,#f97316);color:#fff;box-shadow:0 0 0 14px rgba(251,113,133,.2),0 12px 38px rgba(251,113,133,.45);animation:pulse 1.2s infinite}
+    .mic-btn.auto{background:linear-gradient(135deg,#34d399,#0ea5e9);color:#062019;box-shadow:0 0 0 12px rgba(52,211,153,.18)}
+    @keyframes pulse{0%,100%{transform:scale(1)}50%{transform:scale(1.05)}}
+    .meter-wrap{height:10px;background:#0b1120;border-radius:999px;overflow:hidden;margin:14px auto 8px;max-width:260px;border:1px solid var(--line)}
+    .meter-bar{height:100%;width:0%;background:linear-gradient(90deg,#34d399,#38bdf8,#f472b6);transition:width .06s linear}
+    .row{display:flex;gap:10px;align-items:center}.between{justify-content:space-between}.grow{flex:1}
+    .btn{padding:11px 14px;border-radius:14px;border:1px solid var(--line);background:var(--card2);color:var(--txt);font-weight:700;font-size:14px;cursor:pointer}
+    .btn.pri{background:linear-gradient(135deg,#38bdf8,#818cf8);color:#0b1120;border:none}
+    .btn.ok{background:linear-gradient(135deg,#34d399,#10b981);color:#042016;border:none}
+    .btn.bad{background:rgba(251,113,133,.18);color:#fda4af;border-color:rgba(251,113,133,.35)}
+    .btn:disabled{opacity:.5}
+    .inp{width:100%;padding:12px 14px;border-radius:14px;border:1px solid var(--line);background:#0b1120;color:var(--txt);font-size:15px}
+    .switch-row{display:flex;align-items:center;justify-content:space-between;padding:10px 0;border-top:1px solid var(--line);margin-top:10px;text-align:left}
+    input[type=checkbox]{width:22px;height:22px;accent-color:#38bdf8}
+    .chat-list{display:flex;flex-direction:column;gap:10px;max-height:360px;overflow-y:auto}
+    .turn{background:#0d1526;border:1px solid var(--line);border-radius:16px;padding:12px}
+    .turn .q{font-size:13px;color:#93c5fd;margin-bottom:4px;font-weight:600}
+    .turn .a{font-size:15px;line-height:1.45}
+    .turn .meta{font-size:11px;color:var(--mut);margin-top:6px}
+    .dpad{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;max-width:240px;margin:0 auto 14px}
+    .dpad button{height:58px;border-radius:16px;border:1px solid var(--line);background:var(--card2);color:#fff;font-size:22px;font-weight:800;cursor:pointer}
+    .dpad button.stop{background:#e11d48;border:none;font-size:14px}
+    .grid2{display:grid;grid-template-columns:repeat(2,1fr);gap:8px}
+    .grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
+    .story-btn{text-align:left;padding:12px;border-radius:14px;border:1px solid var(--line);background:#0d1526;color:#fff;cursor:pointer}
+    nav{position:fixed;bottom:0;left:0;right:0;z-index:20;display:grid;grid-template-columns:repeat(4,1fr);background:rgba(15,23,42,.96);backdrop-filter:blur(16px);border-top:1px solid var(--line);padding:6px 4px calc(6px + env(safe-area-inset-bottom))}
+    nav button{background:none;border:none;color:var(--mut);display:flex;flex-direction:column;align-items:center;gap:3px;padding:6px;font-size:11px;font-weight:700;cursor:pointer}
+    nav button.active{color:var(--pri)}
+    nav button span.ic{font-size:20px}
+    .toast{position:fixed;top:68px;left:50%;transform:translateX(-50%);background:#1e293b;border:1px solid var(--pri);color:#fff;padding:10px 16px;border-radius:999px;font-size:13px;font-weight:700;opacity:0;pointer-events:none;transition:opacity .2s;z-index:40;white-space:nowrap}
+    .toast.show{opacity:1}
+  </style>
+</head>
+<body>
+<header>
+  <div class="brand">🤖 <span id="h-name">PikaBot</span> <span style="font-size:11px;color:#38bdf8;font-weight:700">CLOUD</span></div>
+  <div class="chip" id="conn-chip"><span class="dot"></span><span id="conn-txt">Đang kết nối…</span></div>
+</header>
+
+<main>
+  <!-- TAB 1: MIC PHÒNG BÉ & HỎI ĐÁP -->
+  <section class="tab-view active" id="v-mic">
+    <div class="card mic-hero">
+      <div style="font-size:13px;font-weight:700;color:#38bdf8;margin-bottom:10px" id="mic-state">Chạm Micro để hỏi — Pika trả lời ra loa robot!</div>
+      <button class="mic-btn" id="mic-btn" type="button" aria-label="Nói với Pika">🎙️</button>
+      <div class="meter-wrap"><div class="meter-bar" id="meter-bar"></div></div>
+      <div class="mut" id="mic-hint">Hoạt động ở <b>mọi phòng, mọi Wi‑Fi & 4G</b>. Để điện thoại gần bé để làm mic cho robot!</div>
+
+      <div class="switch-row">
+        <div>
+          <div style="font-weight:800;font-size:14px">🎧 Mic phòng bé (Nghe tự động liên tục)</div>
+          <div class="mut">Đặt điện thoại gần bé, tự nghe câu hỏi & tự khóa chống vọng khi robot nói</div>
+        </div>
+        <input type="checkbox" id="sw-room-mic">
+      </div>
+      <div class="switch-row">
+        <div>
+          <div style="font-weight:700;font-size:13px">🗣️ Hỏi trực tiếp (không cần gọi "Pika ơi")</div>
+          <div class="mut">Tắt nếu phòng ồn và chỉ muốn Pika nghe khi gọi tên</div>
+        </div>
+        <input type="checkbox" id="sw-direct" checked>
+      </div>
+    </div>
+
+    <div class="card">
+      <h3>💬 Nhập câu hỏi nhanh cho Pika trả lời bé</h3>
+      <div class="row">
+        <input class="inp grow" id="txt-q" placeholder="VD: Vì sao bầu trời có màu xanh?">
+        <button class="btn pri" id="btn-send">Hỏi</button>
+      </div>
+    </div>
+
+    <div class="card">
+      <div class="row between" style="margin-bottom:10px"><h3 style="margin:0">📝 Hội thoại gần đây</h3><button class="btn" style="padding:5px 10px;font-size:12px" id="btn-clear-chat">Xoá nhớ</button></div>
+      <div class="chat-list" id="chat-list"><div class="mut">Chưa có câu hỏi nào. Hãy bấm Micro hoặc bật Mic phòng bé!</div></div>
+    </div>
+  </section>
+
+  <!-- TAB 2: ĐIỀU KHIỂN -->
+  <section class="tab-view" id="v-ctrl">
+    <div class="card">
+      <h3>🕹️ Lái xe & Nhảy múa</h3>
+      <div class="dpad">
+        <span></span><button data-dir="forward">▲</button><span></span>
+        <button data-dir="left">◀</button><button class="stop" data-dir="stop">DỪNG</button><button data-dir="right">▶</button>
+        <span></span><button data-dir="backward">▼</button><span></span>
+      </div>
+      <div class="grid2">
+        <button class="btn" data-dir="spin_left">↺ Xoay trái</button>
+        <button class="btn" data-dir="spin_right">↻ Xoay phải</button>
+        <button class="btn pri" id="btn-dance">💃 Nhảy múa</button>
+        <button class="btn" id="btn-wiggle">🐛 Lắc lư</button>
+      </div>
+    </div>
+
+    <div class="card">
+      <h3>🗣️ Pika nói thay bố mẹ</h3>
+      <textarea class="inp" id="say-txt" rows="2" placeholder="Nhập câu muốn Pika nói ra loa robot..."></textarea>
+      <div class="row" style="margin-top:10px">
+        <select class="inp grow" id="say-emo">
+          <option value="HAPPY">😊 Vui vẻ</option>
+          <option value="LOVE">🥰 Yêu thương</option>
+          <option value="EXCITED">🤩 Hào hứng</option>
+          <option value="GREETING">👋 Chào hỏi</option>
+          <option value="SLEEPY">😪 Ru ngủ</option>
+        </select>
+        <button class="btn pri" id="btn-say">Nói ngay</button>
+      </div>
+    </div>
+
+    <div class="card">
+      <h3>😊 Biểu cảm & 💡 Đèn & 🔊 Âm lượng</h3>
+      <div class="grid3" style="margin-bottom:12px" id="emo-grid"></div>
+      <div class="row" style="margin-bottom:12px">
+        <button class="btn grow" data-led="0">🌬️ Đèn thở</button>
+        <button class="btn grow" data-led="1">💡 Sáng đều</button>
+        <button class="btn grow" data-led="2">✨ Nhấp nháy</button>
+      </div>
+      <div class="row"><span>🔈</span><input type="range" min="0" max="100" value="80" id="vol-rng" class="grow"><b id="vol-lbl">80%</b></div>
+    </div>
+  </section>
+
+  <!-- TAB 3: KỂ CHUYỆN -->
+  <section class="tab-view" id="v-story">
+    <div class="card">
+      <div class="row between" style="margin-bottom:10px"><h2 style="margin:0">📖 Kho truyện cổ tích</h2><button class="btn bad" id="btn-stop-story">⏹ Dừng</button></div>
+      <div class="mut" style="margin-bottom:12px">Bấm chọn truyện để Pika kể cho bé nghe ra loa robot!</div>
+      <div style="display:flex;flex-direction:column;gap:8px" id="story-list"></div>
+    </div>
+  </section>
+
+  <!-- TAB 4: HỒ SƠ & TRẠNG THÁI -->
+  <section class="tab-view" id="v-info">
+    <div class="card">
+      <h2>🤖 Trạng thái Robot</h2>
+      <div id="robot-info" class="mut">Đang tải…</div>
+    </div>
+    <div class="card">
+      <h3>⚙️ Cài đặt Pika</h3>
+      <div class="mut" style="margin-bottom:6px">Tên của bé</div>
+      <input class="inp" id="cfg-child" style="margin-bottom:10px">
+      <div class="mut" style="margin-bottom:6px">Tên robot</div>
+      <input class="inp" id="cfg-robot" style="margin-bottom:10px">
+      <div class="mut" style="margin-bottom:6px">Tính cách AI</div>
+      <select class="inp" id="cfg-persona" style="margin-bottom:12px">
+        <option value="kid_3yo">🧸 Bạn nhỏ vui tươi (bé 3–6 tuổi)</option>
+        <option value="smart_family">🧠 Trợ lý gia đình thông minh</option>
+        <option value="english_tutor">🔤 Gia sư tiếng Anh</option>
+        <option value="bedtime_story">🌙 Kể chuyện cổ tích dịu dàng</option>
+      </select>
+      <button class="btn pri" style="width:100%" id="btn-save-cfg">💾 Lưu cấu hình</button>
+    </div>
+  </section>
+</main>
+
+<nav>
+  <button class="active" data-tab="mic"><span class="ic">🎙️</span>Mic & Hỏi</button>
+  <button data-tab="ctrl"><span class="ic">🕹️</span>Điều khiển</button>
+  <button data-tab="story"><span class="ic">📖</span>Kể chuyện</button>
+  <button data-tab="info"><span class="ic">⚙️</span>Trạng thái</button>
+</nav>
+<div class="toast" id="toast"></div>
+
+<script>
+(() => {
+  const $ = (s) => document.querySelector(s);
+  const $$ = (s) => Array.from(document.querySelectorAll(s));
+  const esc = (s) => String(s || "").replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+  const toast = (m) => { const t = $("#toast"); t.textContent = m; t.classList.add("show"); clearTimeout(t._tm); t._tm = setTimeout(() => t.classList.remove("show"), 2600); };
+
+  const S = { boot: null, status: {}, chat: [], ws: null, wsOpen: false, robotPlaying: false, muteUntil: 0, busy: false };
+
+  async function api(path, opts = {}) {
+    const o = { method: opts.method || (opts.body !== undefined ? "POST" : "GET"), headers: {} };
+    if (opts.body instanceof FormData) o.body = opts.body;
+    else if (opts.body !== undefined) { o.headers["Content-Type"] = "application/json"; o.body = JSON.stringify(opts.body); }
+    const r = await fetch(path, o);
+    const j = await r.json().catch(() => ({}));
+    if (!r.ok) throw new Error(j.detail || ("HTTP " + r.status));
+    return j;
+  }
+
+  // Tabs
+  $$("nav button").forEach(b => b.addEventListener("click", () => {
+    $$("nav button").forEach(x => x.classList.remove("active"));
+    $$(".tab-view").forEach(x => x.classList.remove("active"));
+    b.classList.add("active");
+    $("#v-" + b.dataset.tab).classList.add("active");
+  }));
+
+  function updateStatusUI() {
+    const st = S.status || {};
+    const chip = $("#conn-chip"), txt = $("#conn-txt");
+    chip.classList.remove("ok", "bad");
+    if (!S.wsOpen) { chip.classList.add("bad"); txt.textContent = "Mất mạng Cloud"; }
+    else if (st.connected) {
+      chip.classList.add("ok");
+      const bat = (st.battery != null && st.battery >= 0) ? ` · 🔋${st.battery}%` : "";
+      txt.textContent = `Robot online${bat}`;
+    } else { txt.textContent = "Đang chờ robot…"; }
+
+    const wf = st.wifi || {};
+    $("#robot-info").innerHTML = `
+      <div>Trạng thái: <b>${st.connected ? "🟢 Robot đã kết nối Cloud" : "🟠 Robot chưa kết nối Cloud"}</b></div>
+      <div>Wi‑Fi robot: <b>${esc(wf.ssid || "(chưa rõ)")}</b> ${wf.ip ? `(${esc(wf.ip)})` : ""}</div>
+      <div>Pin: <b>${st.battery != null && st.battery >= 0 ? st.battery + "%" : "—"}</b> · Cảm xúc: <b>${esc(st.emotion || "IDLE")}</b></div>
+      <div>Phản hồi gần nhất: <b>${st.last_latency_ms ? (st.last_latency_ms/1000).toFixed(1) + " giây" : "—"}</b></div>`;
+    if (st.volume != null) { $("#vol-rng").value = st.volume; $("#vol-lbl").textContent = st.volume + "%"; }
+  }
+
+  function renderChat() {
+    const box = $("#chat-list");
+    if (!S.chat.length) { box.innerHTML = `<div class="mut">Chưa có câu hỏi nào. Hãy bấm Micro hoặc bật Mic phòng bé!</div>`; return; }
+    box.innerHTML = S.chat.slice(0, 20).map(t => `
+      <div class="turn">
+        <div class="q">👶 ${esc(t.heard || "(giọng nói)")}</div>
+        <div class="a">🤖 ${esc(t.reply || "")}</div>
+        <div class="meta">${t.latency_ms ? (t.latency_ms/1000).toFixed(1) + "s · " : ""}${t.sent_to_robot === false ? "⚠️ Robot chưa online" : "🔊 Đã phát ra loa robot"}</div>
+      </div>`).join("");
+  }
+
+  function connectWS() {
+    try { if (S.ws) S.ws.close(); } catch (_) {}
+    const proto = location.protocol === "https:" ? "wss" : "ws";
+    const ws = new WebSocket(`${proto}://${location.host}/ws/pwa`);
+    S.ws = ws;
+    ws.onopen = () => {
+      S.wsOpen = true; updateStatusUI();
+      clearInterval(ws._ping);
+      ws._ping = setInterval(() => { if (ws.readyState === 1) ws.send(JSON.stringify({ type: "ping" })); }, 18000);
+    };
+    ws.onmessage = (ev) => {
+      const m = JSON.parse(ev.data || "{}");
+      if (m.event === "init") { S.status = m.status || {}; S.chat = m.chat || []; updateStatusUI(); renderChat(); }
+      else if (m.event === "status") { S.status = m.data || {}; updateStatusUI(); }
+      else if (m.event === "chat" && m.data) { S.chat.unshift(m.data); S.chat = S.chat.slice(0, 25); renderChat(); }
+      else if (m.event === "playback" && m.data) {
+        S.robotPlaying = !!m.data.playing;
+        if (S.robotPlaying) S.muteUntil = Date.now() + 900;
+        else S.muteUntil = Date.now() + 700;
+      } else if (m.event === "robot_mic_trigger") {
+        // User tapped robot's face/chest button while Phone Room Mic is active -> capture immediately!
+        if (roomMicActive && !manualRecActive) startManualCapture();
+      }
+    };
+    ws.onclose = () => { S.wsOpen = false; clearInterval(ws._ping); updateStatusUI(); setTimeout(connectWS, 2000); };
+  }
+  function wsSend(obj) { if (S.ws && S.ws.readyState === 1) { try { S.ws.send(JSON.stringify(obj)); } catch (_) {} } }
+
+  // =========================================================================
+  // UNIVERSAL WEB AUDIO 16kHz MONO PCM WAV ENGINE (Works on iOS Safari + Android Chrome!)
+  // =========================================================================
+  let audioCtx = null, micStream = null, micNode = null, wakeLock = null;
+  let roomMicActive = false, manualRecActive = false;
+  let capturing = false, capManual = false, capBuffers = [], preRoll = [];
+  let speechFrames = 0, silenceFrames = 0, noiseFloor = 180, lastLevelSent = 0;
+
+  function downsampleTo16k(floatBuf, inRate) {
+    const ratio = inRate / 16000;
+    const outLen = Math.max(1, Math.floor(floatBuf.length / ratio));
+    const out = new Int16Array(outLen);
+    for (let i = 0; i < outLen; i++) {
+      const idx = Math.floor(i * ratio);
+      const s = Math.max(-1, Math.min(1, floatBuf[idx] || 0));
+      out[i] = s < 0 ? s * 32768 : s * 32767;
+    }
+    return out;
+  }
+
+  function encodeWav16k(chunks) {
+    let total = 0;
+    for (const c of chunks) total += c.length;
+    const buf = new ArrayBuffer(44 + total * 2);
+    const v = new DataView(buf);
+    const ws = (off, str) => { for (let i = 0; i < str.length; i++) v.setUint8(off + i, str.charCodeAt(i)); };
+    ws(0, "RIFF"); v.setUint32(4, 36 + total * 2, true); ws(8, "WAVE");
+    ws(12, "fmt "); v.setUint32(16, 16, true); v.setUint16(20, 1, true); v.setUint16(22, 1, true);
+    v.setUint32(24, 16000, true); v.setUint32(28, 32000, true); v.setUint16(32, 2, true); v.setUint16(34, 16, true);
+    ws(36, "data"); v.setUint32(40, total * 2, true);
+    let off = 44;
+    for (const c of chunks) {
+      for (let i = 0; i < c.length; i++, off += 2) v.setInt16(off, c[i], true);
+    }
+    return new Blob([buf], { type: "audio/wav" });
+  }
+
+  async function ensureAudioGraph() {
+    if (audioCtx && micStream) {
+      if (audioCtx.state === "suspended") await audioCtx.resume();
+      return true;
+    }
+    if (!navigator.mediaDevices || !navigator.mediaDevices.getUserMedia) {
+      throw new Error("Trình duyệt chưa hỗ trợ Micro (cần mở bằng HTTPS Safari/Chrome)");
+    }
+    micStream = await navigator.mediaDevices.getUserMedia({
+      audio: { echoCancellation: true, noiseSuppression: true, autoGainControl: true }
+    });
+    const AC = window.AudioContext || window.webkitAudioContext;
+    audioCtx = new AC();
+    if (audioCtx.state === "suspended") await audioCtx.resume();
+    const src = audioCtx.createMediaStreamSource(micStream);
+    const proc = audioCtx.createScriptProcessor(2048, 1, 1);
+    proc.onaudioprocess = (e) => onAudioFrame(e.inputBuffer.getChannelData(0), audioCtx.sampleRate);
+    // Connect through muted gain so iOS Safari keeps ScriptProcessor alive without feedback!
+    const zeroGain = audioCtx.createGain();
+    zeroGain.gain.value = 0;
+    src.connect(proc);
+    proc.connect(zeroGain);
+    zeroGain.connect(audioCtx.destination);
+    micNode = proc;
+    return true;
+  }
+
+  function stopAudioGraph() {
+    if (micNode) { try { micNode.disconnect(); } catch (_) {} micNode = null; }
+    if (micStream) { micStream.getTracks().forEach(t => t.stop()); micStream = null; }
+    if (audioCtx) { try { audioCtx.close(); } catch (_) {} audioCtx = null; }
+    if (wakeLock) { try { wakeLock.release(); } catch (_) {} wakeLock = null; }
+    $("#meter-bar").style.width = "0%";
+  }
+
+  function onAudioFrame(float32, sr) {
+    if (!roomMicActive && !manualRecActive) return;
+    const pcm = downsampleTo16k(float32, sr);
+    let sumSq = 0;
+    for (let i = 0; i < pcm.length; i++) sumSq += pcm[i] * pcm[i];
+    const rms = Math.sqrt(sumSq / pcm.length);
+    const lvl = Math.min(1, rms / 2200);
+    $("#meter-bar").style.width = Math.round(lvl * 100) + "%";
+
+    const now = Date.now();
+    // Echo guard: while robot speaks or server is busy, ignore hands-free mic!
+    if (!capManual && (S.robotPlaying || S.busy || now < S.muteUntil)) {
+      if (capturing) { capturing = false; capBuffers = []; }
+      preRoll = [];
+      return;
+    }
+
+    const startThr = Math.max(380, noiseFloor * 2.8);
+    const keepThr = Math.max(240, noiseFloor * 1.8);
+
+    if (!capturing) {
+      preRoll.push(pcm);
+      if (preRoll.length > 7) preRoll.shift();
+      if (roomMicActive && !S.busy) {
+        if (rms >= startThr) {
+          capturing = true; capManual = false;
+          capBuffers = preRoll.slice(); preRoll = [];
+          speechFrames = 1; silenceFrames = 0;
+          $("#mic-state").textContent = "👂 Đang nghe bé nói…";
+          wsSend({ type: "phone_listening", chime: false, caption: "Pika đang nghe bé..." });
+        } else {
+          noiseFloor = noiseFloor * 0.96 + Math.min(rms, 600) * 0.04;
+        }
+      }
+      return;
+    }
+
+    capBuffers.push(pcm);
+    if (now - lastLevelSent > 180) {
+      lastLevelSent = now;
+      wsSend({ type: "phone_mic_level", level: lvl });
+    }
+    if (rms >= keepThr) { speechFrames++; silenceFrames = 0; }
+    else { silenceFrames++; }
+
+    // Frame duration ~ 2048/48000 ~= 42ms..46ms (18 silent frames ~= 0.8s, 175 max ~= 7.5s)
+    const maxFrames = capManual ? 210 : 175;
+    const minFrames = capManual ? 12 : 10;
+    const endSilence = capManual ? 26 : 18;
+    const totalFrames = capBuffers.length;
+
+    if (totalFrames >= maxFrames || (totalFrames >= minFrames && speechFrames >= 3 && silenceFrames >= endSilence) || (capManual && speechFrames < 2 && totalFrames >= 120)) {
+      finishCapture();
+    }
+  }
+
+  async function finishCapture() {
+    const chunks = capBuffers.slice();
+    const wasManual = capManual;
+    const hadSpeech = speechFrames >= 2;
+    capturing = false; capManual = false; manualRecActive = false;
+    capBuffers = []; speechFrames = 0; silenceFrames = 0;
+    updateMicBtnUI();
+
+    if (!wasManual && !hadSpeech) {
+      wsSend({ type: "phone_idle" });
+      if (roomMicActive) $("#mic-state").textContent = "🎧 Mic phòng bé đang bật — hãy nói chuyện với Pika!";
+      return;
+    }
+    if (!roomMicActive) stopAudioGraph();
+
+    S.busy = true;
+    $("#mic-state").textContent = "🤔 Pika đang suy nghĩ…";
+    try {
+      const wav = encodeWav16k(chunks);
+      const fd = new FormData();
+      fd.append("audio", wav, "phone_voice.wav");
+      const reqWake = !wasManual && !$("#sw-direct").checked ? 1 : 0;
+      const res = await api(`/api/voice?manual=${wasManual ? 1 : 0}&source=phone_mic&require_wake=${reqWake}`, { body: fd });
+      if (res.ignored) {
+        $("#mic-state").textContent = roomMicActive ? "🎧 Mic phòng bé đang bật — hãy nói chuyện với Pika!" : "Chưa nghe rõ lời nói, chạm Micro để hỏi lại!";
+      } else {
+        const durMs = (res.speech && res.speech.duration_ms) || 2500;
+        S.muteUntil = Date.now() + durMs + 900;
+        $("#mic-state").textContent = "🔊 Pika đang trả lời ra loa robot!";
+        setTimeout(() => {
+          if (!capturing) $("#mic-state").textContent = roomMicActive ? "🎧 Mic phòng bé đang bật — hãy nói chuyện với Pika!" : "Chạm Micro để hỏi câu tiếp theo!";
+        }, durMs + 800);
+      }
+    } catch (e) {
+      toast("Lỗi gửi giọng nói: " + e.message);
+      $("#mic-state").textContent = "⚠️ " + e.message;
+    } finally {
+      S.busy = false;
+      updateMicBtnUI();
+    }
+  }
+
+  async function startManualCapture() {
+    if (S.busy) return;
+    try {
+      await ensureAudioGraph();
+      manualRecActive = true;
+      capturing = true; capManual = true;
+      capBuffers = []; speechFrames = 0; silenceFrames = 0;
+      $("#mic-state").textContent = "🎙️ Đang nghe… Hãy đặt câu hỏi (chạm lại để gửi ngay)!";
+      wsSend({ type: "phone_listening", chime: true, caption: "Pika đang nghe... Hãy hỏi đi!" });
+      updateMicBtnUI();
+    } catch (e) {
+      toast(e.message);
+    }
+  }
+
+  function updateMicBtnUI() {
+    const b = $("#mic-btn");
+    b.classList.remove("rec", "auto");
+    if (manualRecActive || capturing) { b.classList.add("rec"); b.textContent = "⏹"; }
+    else if (roomMicActive) { b.classList.add("auto"); b.textContent = "🎧"; }
+    else { b.textContent = "🎙️"; }
+  }
+
+  $("#mic-btn").addEventListener("click", () => {
+    if (manualRecActive || capturing) finishCapture();
+    else startManualCapture();
+  });
+
+  $("#sw-room-mic").addEventListener("change", async (e) => {
+    if (e.target.checked) {
+      try {
+        await ensureAudioGraph();
+        roomMicActive = true;
+        if ("wakeLock" in navigator) { try { wakeLock = await navigator.wakeLock.request("screen"); } catch (_) {} }
+        $("#mic-state").textContent = "🎧 Mic phòng bé đang bật — hãy nói chuyện với Pika!";
+        toast("✅ Đã bật Mic phòng bé tự động");
+      } catch (err) {
+        e.target.checked = false;
+        roomMicActive = false;
+        toast(err.message);
+      }
+    } else {
+      roomMicActive = false; capturing = false; manualRecActive = false;
+      stopAudioGraph();
+      $("#mic-state").textContent = "Chạm Micro để hỏi — Pika trả lời ra loa robot!";
+      toast("Đã tắt Mic phòng bé");
+    }
+    updateMicBtnUI();
+  });
+
+  // Text question
+  async function sendQuestion() {
+    const q = $("#txt-q").value.trim();
+    if (!q) return;
+    $("#txt-q").value = "";
+    $("#btn-send").disabled = true;
+    try {
+      await api("/api/chat", { body: { text: q } });
+      toast("🤖 Pika đang trả lời!");
+    } catch (e) { toast(e.message); }
+    finally { $("#btn-send").disabled = false; }
+  }
+  $("#btn-send").addEventListener("click", sendQuestion);
+  $("#txt-q").addEventListener("keydown", e => { if (e.key === "Enter") sendQuestion(); });
+  $("#btn-clear-chat").addEventListener("click", async () => { await api("/api/voice/reset_memory", { body: {} }); S.chat = []; renderChat(); toast("Đã xoá trí nhớ hội thoại"); });
+
+  // Controls
+  $$("[data-dir]").forEach(b => b.addEventListener("click", () => {
+    const d = b.dataset.dir;
+    if (d === "stop") api("/api/robot/stop", { body: {} }).then(() => toast("⏹ Đã dừng")).catch(e => toast(e.message));
+    else api("/api/robot/move", { body: { direction: d, duration_ms: d.startsWith("spin") ? 1000 : 700 } }).catch(e => toast(e.message));
+  }));
+  $("#btn-dance").addEventListener("click", () => api("/api/robot/dance", { body: { duration: 4.5 } }).then(() => toast("💃 Pika đang nhảy!")));
+  $("#btn-wiggle").addEventListener("click", () => api("/api/robot/macro", { body: { preset: "wiggle" } }).then(() => toast("🐛 Lắc lư!")));
+  $("#btn-say").addEventListener("click", async () => {
+    const t = $("#say-txt").value.trim(); if (!t) return;
+    $("#say-txt").value = "";
+    await api("/api/puppet/speak", { body: { text: t, emotion: $("#say-emo").value } });
+    toast("🗣️ Pika đang nói!");
+  });
+  $$("[data-led]").forEach(b => b.addEventListener("click", () => {
+    const fd = new FormData(); fd.append("mode", b.dataset.led);
+    api("/api/robot/led", { body: fd }).then(() => toast("💡 Đã đổi đèn"));
+  }));
+  let volTm = 0;
+  $("#vol-rng").addEventListener("input", e => {
+    const lv = +e.target.value; $("#vol-lbl").textContent = lv + "%";
+    clearTimeout(volTm); volTm = setTimeout(() => api("/api/robot/volume", { body: { level: lv } }), 250);
+  });
+  $("#btn-stop-story").addEventListener("click", () => api("/api/stories/stop", { body: {} }).then(() => toast("⏹ Đã dừng truyện")));
+
+  const EMOS = [["HAPPY","😊 Vui"],["LOVE","🥰 Thương"],["LAUGHING","😂 Cười"],["EXCITED","🤩 Phấn khích"],["WINK","😉 Nháy mắt"],["COOL","😎 Ngầu"],["SURPRISED","😮 Ngạc nhiên"],["THINKING","🤔 Nghĩ"],["SLEEPY","😪 Ngủ"]];
+  $("#emo-grid").innerHTML = EMOS.map(([k, l]) => `<button class="btn" data-emo="${k}">${l}</button>`).join("");
+  $$("[data-emo]").forEach(b => b.addEventListener("click", () => api("/api/robot/emotion", { body: { emotion: b.dataset.emo } })));
+
+  $("#btn-save-cfg").addEventListener("click", async () => {
+    try {
+      await api("/api/config", { body: { child_name: $("#cfg-child").value.trim(), robot_name: $("#cfg-robot").value.trim(), ai_persona: $("#cfg-persona").value } });
+      toast("✅ Đã lưu cấu hình!");
+    } catch (e) { toast(e.message); }
+  });
+
+  // Boot
+  (async () => {
+    try {
+      const b = await api("/api/app/bootstrap");
+      S.boot = b; S.status = b.status || {}; S.chat = b.chat || [];
+      $("#h-name").textContent = b.robot_name || "PikaBot";
+      $("#cfg-child").value = b.child_name || "Khoai";
+      $("#cfg-robot").value = b.robot_name || "Pika";
+      $("#cfg-persona").value = b.persona || "kid_3yo";
+      $("#story-list").innerHTML = (b.stories || []).map(s => `<button class="story-btn" data-sid="${esc(s.id)}"><b>${esc(s.emoji || "📖")} ${esc(s.title)}</b><div class="mut">${esc(s.category || "")}</div></button>`).join("");
+      $$("[data-sid]").forEach(btn => btn.addEventListener("click", async () => {
+        await api("/api/stories/play", { body: { id: btn.dataset.sid } });
+        toast("📖 Pika bắt đầu kể chuyện!");
+      }));
+      updateStatusUI(); renderChat();
+    } catch (e) { toast("Lỗi tải dữ liệu: " + e.message); }
+    connectWS();
+  })();
+})();
+</script>
+</body>
+</html>
